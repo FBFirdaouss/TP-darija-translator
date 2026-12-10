@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "Darija Translator",
+    "version": "1.0.0",
+    "description": "Translate text into Moroccan Darija",
+    "permissions": [
+        "storage",
+        "contextMenus",
+        "sidePanel"
+    ],
+    "host_permissions": [
+        "http://localhost:8080/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "side_panel": {
+        "default_path": "sidepanel.html"
+    }
+}
