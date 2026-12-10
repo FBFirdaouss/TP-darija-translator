@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darija Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Side-panel interface for entering text and viewing the Darija translation. -->
+<div class="container">
+    <header class="app-header">
+        <div class="brand-mark" aria-hidden="true">د</div>
+        <div class="brand-copy">
+            <p class="eyebrow">DARija · MAROC</p>
+            <h1>Darija Translator</h1>
+        </div>
+    </header>
+    <p class="subtitle">Traduisez vos textes en darija marocaine</p>
+
+    <label for="inputText">Texte à traduire</label>
+    <textarea id="inputText" placeholder="Saisissez ou collez votre texte ici…"></textarea>
+
+    <button id="translateBtn" class="button-primary">Traduire</button>
+
+    <div class="result-container">
+        <h3>Traduction en Darija</h3>
+        <p id="result" aria-live="polite">La traduction apparaîtra ici…</p>
+    </div>
+    <button id="listenBtn" class="button-secondary" disabled>
+        🔊 Écouter la traduction
+    </button>
+
+    <button id="stopBtn" class="button-stop" disabled>
+        ⏹ Arrêter la lecture
+    </button>
+</div>
+
+<script src="sidepanel.js"></script>
+</body>
+</html>

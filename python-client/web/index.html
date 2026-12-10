@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f7f6">
+    <title>Darija Translator</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="page">
+    <header class="app-header">
+        <div class="brand-mark" aria-hidden="true">د</div>
+        <div>
+            <p class="eyebrow">DARIJA · MAROC</p>
+            <h1>Darija Translator</h1>
+        </div>
+    </header>
+    <p class="subtitle">Traduisez l’anglais en darija marocaine et écoutez le résultat.</p>
+
+    <section class="card" aria-labelledby="input-title">
+        <label id="input-title" for="source-text">Texte en anglais</label>
+        <textarea id="source-text" placeholder="Écrivez votre texte en anglais…" rows="6"></textarea>
+        <div class="input-actions">
+            <button id="translate-button" class="button button-primary" type="button">Traduire</button>
+            <button id="clear-button" class="button button-secondary" type="button">Effacer</button>
+        </div>
+    </section>
+
+    <section class="card result-card" aria-labelledby="result-title">
+        <div class="result-heading">
+            <h2 id="result-title">Traduction en darija marocaine</h2>
+            <button id="copy-button" class="button button-secondary copy-button" type="button" disabled>Copier</button>
+        </div>
+        <p id="translation" class="translation" dir="rtl" lang="ar" aria-live="polite">Votre traduction apparaîtra ici.</p>
+        <div class="speech-actions">
+            <label for="provider">Voix</label>
+            <select id="provider">
+                <option value="">Par défaut du serveur</option>
+                <option value="edge">Edge-TTS</option>
+                <option value="gemini">Gemini TTS</option>
+            </select>
+            <button id="speak-button" class="button button-primary" type="button" disabled>🔊 Écouter la traduction</button>
+            <button id="stop-button" class="button button-stop" type="button" disabled>⏹ Arrêter</button>
+        </div>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <footer>Audio généré par l’API Spring Boot · Fait avec ❤️ pour la darija marocaine</footer>
+</main>
+<script src="/app.js" defer></script>
+</body>
+</html>
