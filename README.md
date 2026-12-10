@@ -30,6 +30,20 @@ A Darija (Moroccan Arabic) translation platform with speech synthesis and web, m
 - Node.js and npm for the Expo client.
 - Chrome to load the browser extension.
 
+  use case diagram :
+  <img width="760" height="329" alt="image" src="https://github.com/user-attachments/assets/93d000a2-80a6-4ea5-ab53-de0b550965ae" />
+
+  sequence diagrame :
+  <img width="607" height="433" alt="image" src="https://github.com/user-attachments/assets/24d54a09-2aeb-46e0-9b38-9ab80b67c8f0" />
+
+  class diagram :
+  <img width="646" height="345" alt="image" src="https://github.com/user-attachments/assets/6efda777-968b-4308-b271-be0e6ec4e7ef" />
+
+  deployement diagram : 
+  <img width="959" height="359" alt="image" src="https://github.com/user-attachments/assets/5dbce2f1-4459-497c-a0c7-7f1f975f8407" />
+
+
+
 ## Start the API
 
 From the project root in PowerShell, set the API key and start Spring Boot:
